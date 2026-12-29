@@ -4,8 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "jest tests/incident.test.js",
-    "test:watch": "jest --watch tests/incident.test.js"
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "mutate": "stryker run stryker.config.json"
 },
   "keywords": [],
   "author": "",
