@@ -5,7 +5,7 @@ const ROLE_PERMISSIONS = {
 };
 
 function checkPermission(role, action) {
-    if (!ROLE_PERMISSIONS[role]) {
+    if (!Object.hasOwn(ROLE_PERMISSIONS, role)) {
         return {
             allowed: false,
             message: "Invalid user role"

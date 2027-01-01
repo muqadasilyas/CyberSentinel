@@ -6,11 +6,13 @@
     "projectType": "custom",
     "enableFindRelatedTests": true
   },
- "mutate": [
+ "thresholds": { "high": 90, "low": 80, "break": 80 },
+"mutate": [
     "src/incident.js",
     "src/riskEngine.js",
     "src/responseManager.js",
-    "src/accessControl.js"
+    "src/accessControl.js",
+    "src/incidentWorkflow.js"
 ],
   "coverageAnalysis": "perTest",
   "reporters": [

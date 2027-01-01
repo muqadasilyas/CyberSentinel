@@ -76,3 +76,13 @@ describe("CyberSentinel Access Control", () => {
     });
 
 });
+
+test.each(["toString", "constructor", "__proto__"])(
+    "rejects inherited property %s as a role",
+    (role) => {
+        expect(checkPermission(role, "view")).toEqual({
+            allowed: false,
+            message: "Invalid user role"
+        });
+    }
+);
